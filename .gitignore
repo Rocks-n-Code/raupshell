@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Kept out of the public repository:
+# generated shells and videos
+shells/
+*.stl
+*.mp4
+# video-making tool
+morph_video.py
+# personal notebook (writes into shells/, uses pyvista)
+shell_make.ipynb
+# the paper is the publisher's copyright; cite it instead
+Raup_1966.pdf
+# local working notes
+NOTES.md
